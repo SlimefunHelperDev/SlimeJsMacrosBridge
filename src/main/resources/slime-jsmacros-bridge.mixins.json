@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.matl114.jsmacrosbridge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "me.matl114.jsmacrosbridge.mixin.JsMacrosMixinPlugin",
+  "mixins": [
+    "JsMacrosContextMixin",
+    "JsMacrosCEContextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

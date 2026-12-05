@@ -1,0 +1,14 @@
+.gradle/
+build/
+out/
+run/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.log
+hs_err_*.log
+.claude/
+.codex/
+.gemini/
+progress/

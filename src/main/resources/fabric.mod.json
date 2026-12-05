@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "slime_jsmacros_bridge",
+  "version": "${version}",
+  "name": "SlimefunHelper JsMacros Bridge",
+  "description": "JsMacros libraries for SlimefunHelper.",
+  "authors": [
+    "matl114"
+  ],
+  "environment": "*",
+  "accessWidener": "slime-jsmacros-bridge.accesswidener",
+  "entrypoints": {
+    "slimefunhelper": [
+      "me.matl114.jsmacrosbridge.JsMacrosBridgePlugin"
+    ]
+  },
+  "mixins": [
+    "slime-jsmacros-bridge.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*",
+    "slimefunhelper": "*"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "widget.click-gui.module-name.Tasks.JsMacros": "JsMacros",
+  "widget.click-gui.module-name.Tasks.JsMacros.tooltips": "启用 JsMacros 脚本桥接",
+  "module-toggle.jsmacros.enable": "JsMacros",
+  "module-toggle.jsmacros.auto-import-symbols": "自动导入符号",
+  "module-toggle.jsmacros.key-events-to-event": "按键事件转 SlimeJsEvent",
+  "widget.jsmacros.hotkey": "热键",
+  "widget.jsmacros.context": "事件上下文"
+}
